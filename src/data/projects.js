@@ -1,5 +1,37 @@
 const projects = [
   {
+    slug: "apple-insights",
+    title: "Apple Insights",
+    year: "2026",
+    summary:
+      "Interaktiv oplevelse, der viser, hvordan du har brugt din iPhone i 2026.",
+    description:
+      "Apple Insights er en interaktiv oplevelse, der viser, hvordan du har brugt din iPhone i 2026. Oplevelsen er bygget på data fra din iPhone og viser din brug af skærmtid, fotos og sundhed. Dette er ikke et officielt samarbejde med Apple og dataene er kun testdata.",
+    tags: ["Next.js", "Figma", "Supabase", "Motion", "Rive"],
+    image: `${import.meta.env.BASE_URL}apple-insights-cover.svg`,
+    links: [
+      { label: "Udforsk projekt", href: "https://appleinsights.dk" },
+      {
+        label: "GitHub repository",
+        href: "https://github.com/Sebbbenator/apple-insights",
+      },
+      {
+        label: "Figma prototype",
+        href: "https://www.figma.com/design/uNR786zuGSioQMDIHqyS6V/Dynamic-User-Interface--Copy-?node-id=198-309",
+      },
+    ],
+    image: `${import.meta.env.BASE_URL}apple-insights-start-screen-mockup.jpg`,
+    detailImages: [
+      `${import.meta.env.BASE_URL}apple-insights-start-screen-mockup.jpg`,
+      `${import.meta.env.BASE_URL}apple-insights-home-settings-mockup.jpg`,
+      `${import.meta.env.BASE_URL}apple-insights-fotos-1-mockup.jpg`,
+      `${import.meta.env.BASE_URL}apple-insights-fotos-2-mockup.jpg`,
+      `${import.meta.env.BASE_URL}apple-insights-fotos-3-mockup.jpg`,
+      `${import.meta.env.BASE_URL}apple-insights-fotos-4-mockup.jpg`,
+      `${import.meta.env.BASE_URL}apple-insights-design.jpg`,
+    ],
+  },
+  {
     slug: "la-rouge-doccasion",
     title: "La Rouge / d'occasion",
     year: "2026",
