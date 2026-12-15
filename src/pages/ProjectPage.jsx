@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router";
 import projects from "../data/projects";
+import ProjectImage from "../components/ProjectImage";
 
 function ProjectPage() {
   const { slug } = useParams();
@@ -64,8 +65,10 @@ function ProjectPage() {
               {item.text}
             </p>
           ) : (
-            <img
+            <ProjectImage
               className="detail-image"
+              sizes="(max-width: 1112px) calc(100vw - 2rem), 1080px"
+              loading={index === 0 ? "eager" : "lazy"}
               src={item.src}
               alt={item.alt ?? `${project.title} billede ${index + 1}`}
               key={`${project.slug}-image-${index}`}

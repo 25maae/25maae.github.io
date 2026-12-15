@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import ScrollArrow from "../components/ScrollArrow";
 import LinkArrow from "../components/LinkArrow";
+import ProjectImage from "../components/ProjectImage";
 import projects from "../data/projects";
 
 function HomePage() {
@@ -22,6 +23,7 @@ function HomePage() {
           src={`${import.meta.env.BASE_URL}pb-bw-75.png`}
           alt="Portræt af Martin Hammerum Ærensgaard"
           className="home-portrait"
+          loading="lazy"
           fetchPriority="high"
         />
       </section>
@@ -36,7 +38,12 @@ function HomePage() {
           {projects.map((project) => (
             <article key={project.slug}>
               <Link className="work-link" to={`/projects/${project.slug}`}>
-                <img src={project.image} alt="" loading="lazy" />
+                <ProjectImage
+                  src={project.image}
+                  alt=""
+                  loading="lazy"
+                  sizes="(max-width: 600px) calc(100vw - 2rem), (max-width: 900px) 48vw, (max-width: 1152px) 32vw, 360px"
+                />
                 <div className="work-caption">
                   <span className="eyebrow">{project.year}</span>
                   <h3>{project.title}</h3>

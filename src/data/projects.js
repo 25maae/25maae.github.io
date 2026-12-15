@@ -8,7 +8,6 @@ const projects = [
     description:
       "Apple Insights er en interaktiv oplevelse, der viser, hvordan du har brugt din iPhone i 2026. Oplevelsen er bygget på data fra din iPhone og viser din brug af skærmtid, fotos og sundhed. Dette er ikke et officielt samarbejde med Apple og dataene er kun testdata.",
     tags: ["Next.js", "Figma", "Supabase", "Motion", "Rive"],
-    image: `${import.meta.env.BASE_URL}apple-insights-cover.svg`,
     links: [
       { label: "Udforsk projekt", href: "https://appleinsights.dk" },
       {
