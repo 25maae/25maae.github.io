@@ -20,7 +20,7 @@ function HomePage() {
         </div>
         <ScrollArrow />
         <img
-          src={`${import.meta.env.BASE_URL}pb-bw-75.png`}
+          src={`${import.meta.env.BASE_URL}portrait-lossless.webp`}
           alt="Portræt af Martin Hammerum Ærensgaard"
           className="home-portrait"
           loading="lazy"

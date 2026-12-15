@@ -13,7 +13,16 @@ export default function ScrollArrow() {
     measure();
     const observer = new ResizeObserver(measure);
     observer.observe(element);
-    return () => observer.disconnect();
+    const visibility = new IntersectionObserver(([entry]) => {
+      const svg = element.querySelector("svg");
+      if (entry.isIntersecting) svg?.unpauseAnimations();
+      else svg?.pauseAnimations();
+    });
+    visibility.observe(element);
+    return () => {
+      observer.disconnect();
+      visibility.disconnect();
+    };
   }, []);
 
   return (
