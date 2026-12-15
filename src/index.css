@@ -305,85 +305,49 @@ p {
 }
 
 
-#root:has(.contact-page) {
-  display: grid;
-  grid-template-rows: auto 1fr;
-  min-height: 100svh;
-}
-
-main:has(> .contact-page),
-.contact-page {
-  display: grid;
-}
-
-.contact-page {
+.home-contact {
+  border-top: 1px solid #d7c7c6;
+  padding: clamp(2rem, 5vw, 3.5rem) 0;
   color: var(--brand-color);
   font-family: var(--text-font);
 }
 
-.contact-inner {
-  width: min(100% - 2rem, 1120px);
-  margin-inline: auto;
-  padding-block: clamp(1rem, 6svh, 5rem) clamp(1rem, 4svh, 3rem);
-  display: grid;
-  align-content: space-between;
-  gap: clamp(1rem, 4svh, 3rem);
-}
-
-.contact-inner h1 {
-  margin: 0;
+.home-contact h2 {
+  margin-bottom: 1.5rem;
   color: inherit;
-  font-size: clamp(3.25rem, min(11vw, 17svh), 9rem);
-  line-height: .95;
+  font-size: clamp(1.8rem, 4vw, 3rem);
 }
 
-.contact-inner h1 em {
-  display: block;
-  margin-left: .45em;
-  font-family: Georgia, serif;
-  font-weight: normal;
-  letter-spacing: -.055em;
-}
-
-.contact-details, .contact-socials {
+.home-contact-links {
   display: flex;
   flex-wrap: wrap;
+  justify-content: space-between;
   align-items: baseline;
   gap: 1rem 2rem;
 }
 
-.contact-details {
-  justify-content: space-between;
-  border-top: 1px solid color-mix(in srgb, currentColor 40%, transparent);
-  padding-top: 1.4rem;
+.home-contact a {
+  text-decoration: none;
 }
 
-.contact-details a {
+.home-contact a:is(:hover, :focus-visible) {
   text-decoration: underline;
-  text-decoration-color: transparent;
   text-underline-offset: .2em;
 }
 
-.contact-details a:is(:hover, :focus-visible) {
-  text-decoration-color: currentColor;
+.home-contact-email {
+  font-size: clamp(1.05rem, 2vw, 1.4rem);
+  overflow-wrap: anywhere;
 }
 
-.contact-email {
-  font-size: clamp(1.25rem, 3.3vw, 2.75rem);
-  letter-spacing: -.025em;
-}
-
-.contact-socials {
-  padding: 0;
+.home-contact ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 2rem;
   margin: 0;
+  padding: 0;
   list-style: none;
 }
-
-.contact-socials a {
-  display: inline-block;
-  padding-block: .7rem;
-}
-
 .footer {
   display: flex;
   justify-content: center;

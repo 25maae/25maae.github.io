@@ -48,6 +48,18 @@ function HomePage() {
           ))}
         </div>
       </section>
+      <footer className="home-contact" id="kontakt">
+        <h2>Lad os kreere sammen.</h2>
+        <div className="home-contact-links">
+          <a className="home-contact-email" href="mailto:martinhammerum2@gmail.com">
+            martinhammerum2<wbr />@gmail.com
+          </a>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/martin-%C3%A6rensgaard-a649a026b/" target="_blank" rel="noreferrer">LinkedIn <LinkArrow /></a></li>
+            <li><a href="https://github.com/25maae" target="_blank" rel="noreferrer">GitHub <LinkArrow /></a></li>
+          </ul>
+        </div>
+      </footer>
     </div>
   );
 }

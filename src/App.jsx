@@ -2,7 +2,6 @@ import { Navigate, Route, Routes, useLocation } from "react-router";
 import { useEffect } from "react";
 import Navbar from "./components/Navbar";
 import AboutPage from "./pages/AboutPage";
-import ContactPage from "./pages/ContactPage";
 import HomePage from "./pages/HomePage";
 import NotFoundPage from "./pages/NotFoundPage";
 import ProjectPage from "./pages/ProjectPage";
@@ -13,11 +12,11 @@ function App() {
   const lenis = useLenis();
 
   useEffect(() => {
-    if (location.pathname === "/" && location.hash === "#projekter") {
-      const gallery = document.getElementById("projekter");
-      if (gallery) {
-        if (lenis) lenis.scrollTo(gallery, { immediate: true });
-        else gallery.scrollIntoView({ behavior: "instant" });
+    if (location.pathname === "/" && ["#projekter", "#kontakt"].includes(location.hash)) {
+      const target = document.getElementById(location.hash.slice(1));
+      if (target) {
+        if (lenis) lenis.scrollTo(target, { immediate: true });
+        else target.scrollIntoView({ behavior: "instant" });
         return;
       }
     }
@@ -35,7 +34,7 @@ function App() {
             <Route path="/projects" element={<Navigate to="/#projekter" replace />} />
             <Route path="/projects/:slug" element={<ProjectPage />} />
             <Route path="/about" element={<AboutPage />} />
-            <Route path="/contact" element={<ContactPage />} />
+            <Route path="/contact" element={<Navigate to="/#kontakt" replace />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </main>
