@@ -327,6 +327,7 @@ p {
 }
 
 .home-contact a {
+  color: var(--text-color);
   text-decoration: none;
 }
 
@@ -559,6 +560,10 @@ p {
 
 .home-page .section-heading :is(h2, p) {
   margin: 0;
+}
+
+.home-page .section-heading h2 {
+  color: var(--brand-color);
 }
 
 .work-link {
